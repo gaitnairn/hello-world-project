@@ -1,0 +1,45 @@
+/**
+ * Button component styles
+ */
+
+.button {
+  font-size: 1.5rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 1.25rem;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.button:active {
+  transform: translateY(0);
+  opacity: 0.7;
+}
+
+/* Number buttons - light gray */
+.number {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+/* Operator buttons - orange */
+.operator {
+  background-color: #ff9500;
+  color: white;
+}
+
+/* Function buttons (C, =) - darker gray */
+.function {
+  background-color: #a5a5a5;
+  color: white;
+}
